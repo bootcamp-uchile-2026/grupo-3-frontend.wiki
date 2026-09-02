@@ -76,7 +76,32 @@ El proyecto está dividido en múltiples repositorios según capa/plataforma:
 
 ### 5.1 Arquitectura de carpetas
 
-La organización de carpetas se basará en el **userflow / sitemap** del producto.
+La estructura del Frontend se organiza tomando como referencia las principales áreas definidas en el **sitemap** de PetLove. Las vistas relacionadas se agrupan en carpetas según su funcionalidad, facilitando la organización y el mantenimiento del proyecto.
+
+```text
+grupo-3-frontend/
+├── index.html
+├── tienda.html
+├── carrito-compras.html
+├── styles.css
+├── categoria/
+│   ├── categoria-productos.html
+│   └── productos/
+│       └── producto-individual.html
+├── carrito-compras/
+│   └── checkout.html
+├── mi-perfil/
+│   ├── perfil-usuario.html
+│   ├── perfil-mascota.html
+│   └── perfil-mascota/
+│       └── historial-medico.html
+└── servicios-veterinarios/
+    ├── agendar-veterinario-lista-servicios.html
+    ├── agendar-veterinario-profesional.html
+    └── agendar-veterinario-datos-contacto.html
+```
+
+Los estilos del proyecto se encuentran centralizados en un único archivo **`styles.css`**, compartido por las distintas vistas de la aplicación.
 
 ### 5.2 Convenciones de Git / Gitflow
 
